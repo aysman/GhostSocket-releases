@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>GhostSocket Updates</title>
+    <link>https://github.com/aysman/GhostSocket-releases</link>
+    <language>en</language>
+    <item>
+      <title>Version 2.0.1</title>
+      <pubDate>Fri, 27 Nov 2026 14:10:00 +0100</pubDate>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.1/GhostSocket-2.0.1.zip"
+        sparkle:edSignature="mxatm5AOEXhfNRyfFyKDWmpte9Q1fZXUJMLzeOTIIw4siMSVYyVtGeiOfSIBNNmcmYSvii8oOLQ42NHpuKVfCw=="
+        length="9999602"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
