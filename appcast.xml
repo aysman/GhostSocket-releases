@@ -5,15 +5,15 @@
     <link>https://github.com/aysman/GhostSocket-releases</link>
     <language>en</language>
     <item>
-      <title>Version 2.0.1</title>
-      <pubDate>Fri, 27 Nov 2026 14:10:00 +0100</pubDate>
-      <sparkle:version>110</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <title>Version 2.0.2</title>
+      <pubDate>Mon, 30 Nov 2026 08:38:00 +0100</pubDate>
+      <sparkle:version>111</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.1/GhostSocket-2.0.1.zip"
-        sparkle:edSignature="mxatm5AOEXhfNRyfFyKDWmpte9Q1fZXUJMLzeOTIIw4siMSVYyVtGeiOfSIBNNmcmYSvii8oOLQ42NHpuKVfCw=="
-        length="9999602"
+        url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.2/GhostSocket-2.0.2.zip"
+        sparkle:edSignature="PODPIS_EDDSA_Z_KROKU_1"
+        length="7626861"
         type="application/octet-stream" />
     </item>
   </channel>
