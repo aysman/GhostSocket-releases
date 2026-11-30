@@ -12,7 +12,7 @@
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
         url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.2/GhostSocket-2.0.2.zip"
-        sparkle:edSignature="PODPIS_EDDSA_Z_KROKU_1"
+        sparkle:edSignature="4Zuqh+OYp0WlOXEcuw+o5iDyC6CzcdBUeCp7611iqknyZ8GiIZqPWWgBfxpOM2Zg1Kp5eQupe+wJto5LiJLlAQ=="
         length="7626861"
         type="application/octet-stream" />
     </item>
