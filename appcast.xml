@@ -5,16 +5,14 @@
     <link>https://github.com/aysman/GhostSocket-releases</link>
     <language>en</language>
     <item>
-      <title>Version 2.0.2</title>
-      <pubDate>Mon, 30 Nov 2026 08:38:00 +0100</pubDate>
-      <sparkle:version>111</sparkle:version>
-      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.2/GhostSocket-2.0.2.zip"
-        sparkle:edSignature="4Zuqh+OYp0WlOXEcuw+o5iDyC6CzcdBUeCp7611iqknyZ8GiIZqPWWgBfxpOM2Zg1Kp5eQupe+wJto5LiJLlAQ=="
-        length="7626861"
-        type="application/octet-stream" />
-    </item>
+         <title>Version 2.0.2</title>
+         <pubDate>Mon, 30 Nov 2026 09:31:31 +0000</pubDate>
+         <sparkle:version>112</sparkle:version>
+         <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+         <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+         <enclosure url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.2/GhostSocket-2.0.2.zip"
+                    sparkle:edSignature="84M51mbGgbgwgIwo+DDJr3GQerrNWthRW0kLfI3X4gHx2b90dCQ2FWgdZumhxvU00HEZIyf0+8fgvjJYC8y+CQ==" length="7605200"
+                    type="application/octet-stream" />
+     </item>
   </channel>
 </rss>
