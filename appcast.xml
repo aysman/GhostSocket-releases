@@ -4,6 +4,17 @@
     <title>GhostSocket Updates</title>
     <link>https://github.com/aysman/GhostSocket-releases</link>
     <language>en</language>
+        <item>
+            <title>GhostSocket 2.0.4</title>
+            <pubDate>Wed, 02 Dec 2026 06:49:04 +0000</pubDate>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.4/GhostSocket-2.0.4.zip"
+                sparkle:edSignature="jMtakBNa4Hhc700s0uQsfMti50SkLBYq6e7n+kNGZC75jF/LTrZNtyRX87jwo27lsusLunH+C8i4dRCBYKWNAQ==" length="28113690"
+                type="application/octet-stream" />
+        </item>
     <item>
       <title>GhostSocket 2.0.3</title>
       <pubDate>Mon, 30 Nov 2026 11:00:00 +0100</pubDate>
@@ -16,17 +27,5 @@
         length="29226318"
         type="application/octet-stream" />
     </item>
-    <item>
-  <title>GhostSocket 2.0.3</title>
-  <pubDate>Mon, 30 Nov 2026 11:00:00 +0100</pubDate>
-  <sparkle:version>114</sparkle:version>
-  <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <enclosure
-    url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.0.3/GhostSocket-2.0.3.zip"
-    sparkle:edSignature="JFhsi2klzDS0KvROMCv4hNQuCijE48C7mFiKV/GXy0gi7AUVxfM1Aqr4BXRTKbZttKv18m1dar1vzcmYN15nAQ=="
-    length="29226318"
-    type="application/octet-stream" />
-</item>
-  </channel>
+    </channel>
 </rss>
