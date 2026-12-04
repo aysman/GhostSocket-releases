@@ -6,13 +6,13 @@
     <language>en</language>
         <item>
             <title>GhostSocket 2.1.0</title>
-            <pubDate>Thu, 03 Dec 2026 22:20:54 +0000</pubDate>
+            <pubDate>Fri, 04 Dec 2026 09:44:29 +0000</pubDate>
             <sparkle:version>123</sparkle:version>
             <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure
                 url="https://github.com/aysman/GhostSocket-releases/releases/download/v2.1.0/GhostSocket-2.1.0.zip"
-                sparkle:edSignature="dnJeUV8uUAXSqcIpHR+edvzOQAjkNQZOQ1ShRY4VRHSuc/4BuQWn8taf9DKUwVkGANUdH6ZK5TIe1oEAnZAmBA==" length="29372207"
+                sparkle:edSignature="dAde7XRuPe+VajD6XcBQCuWAROWX2FP9DQt/u3W/mQCamfnuwnNLfxxZpM4jR/ae+2biH4MOiIYEp2kO5ECEAg==" length="29379317"
                 type="application/octet-stream" />
         </item>
         <item>
