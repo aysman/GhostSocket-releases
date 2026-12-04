@@ -24,7 +24,7 @@ GhostSocket consolidates daily remote administration across mixed Windows, Linux
 Install directly via the official Homebrew Tap:
 
 ```bash
-brew install --cask aysman/tap/ghostsocket
+brew install --cask aysman/tap/ghostsocket && xattr -cr /Applications/GhostSocket.app
 ```
 
 To update to the latest release later:
